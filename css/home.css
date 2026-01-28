@@ -1,0 +1,47 @@
+@import url("grid.css");
+@import url("image.css");
+@import url("nav.css");
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  line-height: 1.6em;
+  margin: 0;
+  padding: 0;
+  background-image: url("../images/copilotbackground2.png");
+  background-color: rgba(255,255,255,0.75);
+  background-blend-mode: multiply;
+  background-blend-mode: lighten;
+  background-op
+
+}
+
+h1, h2 {
+  color: black;
+}
+
+h1 {
+  font-size: 250%;
+}
+
+h2 {
+  font-size: 160%;
+  text-decoration: underline;
+}
+
+p {
+  color: black;
+}
+
+.directions-footer {
+  font-size: 18px;
+  text-decoration: underline;
+  color: red;
+  text-shadow: black;
+  text-align: center;
+  padding: 10px;
+}
+
+hr {
+  clear: both;
+}

@@ -1,0 +1,107 @@
+.banner-img {
+  display: block;
+  max-width: 150%;
+  height: 500px;
+  margin-left: 100%;
+  margin-right: 0%;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+.banner-img2 {
+  display: block;
+  max-width: 150%;
+  height: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  object-position: center;
+}
+
+.small-right-img {
+  width: 50px;
+  height: 50px;
+  float: right;
+  margin: 5px;
+}
+
+.medium-right-img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  float: right;
+  margin: 10px;
+  padding-bottom: 10px;
+}
+
+.large-right-img {
+  display: block;
+  width: 450px;
+  float: right;
+  margin-left: 40px;
+  padding-left: 30px;
+  padding-bottom: 10px;
+}
+
+.small-left-img {
+  width: 80px;
+  height: 80px;
+  float: left;
+  margin: 5px;
+}
+
+.medium-left-img {
+  width: 600px;
+  margin: 10px;
+}
+
+.large-left-img {
+  display: block;
+  width: 400px;
+  height: 400px;
+  float: left;
+  margin-right: 40px;
+  padding-right: 30px;
+  padding-bottom: 10px;
+  
+}
+
+.large-top-img {
+  display: block;
+  width: 780px;
+  height: 400px;
+  margin-right: 0px;
+  padding-bottom: 10px;
+}
+
+.small-centre-img {
+  display: block;
+  width: 50px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.medium-centre-img {
+  display: block;
+  width: 150px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.large-centre-img {
+  display: block;
+  width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.video-thumb {
+  position: relative;
+  display: inline-block;
+}
+
+.video-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
