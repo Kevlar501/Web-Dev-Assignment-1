@@ -7,6 +7,7 @@
 The site itself is still a work in progress, however for the purposes of the assignment, I believe that it has sufficiently showcased what was asked in the rubric. This became a passion-project of mine, so I could spend endless amounts of time editing and improving it.
 One thing I will note is that I ran into a video config error while embedding a youtube video into the wildlife.html page. I believe this is due to policy changes by YouTube, and may have something to do with the refferer policy. I have yet to come up with a solution to show the embedded video as a playable element within the site, however I have left it in as the player does allow visitor to watch the video on YouTube.
 
+##
 
 ### References:
 Below are references for the images I used. FULL DISCLOSURE: The background image was generated with Microsoft Copilot as I could not find a suitable background image to fit with the project, though this is the only element of the project that is either not my own work or an attributed source. All of the code has been from the course, attributed, or figured out via independent learning/prior knowledge and then written in using my own understanding of the code: Such as the embedded video where youtube gives you the (supposed) proper html format to embed the video. 
